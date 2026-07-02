@@ -1,7 +1,7 @@
 name = "JLXSyntax"
 uuid = "07bf817f-78d3-4ea8-a096-43d36d7ce150"
 authors = ["Claire Foster <aka.c42f@gmail.com> and contributors", "synt7x"]
-version = "1.0.0-DEV"
+version = "1.0.0"
 
 [compat]
 Serialization = "1.0"
