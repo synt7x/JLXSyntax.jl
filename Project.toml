@@ -5,5 +5,4 @@ authors = ["synt7x"]
 version = "1.0.0"
 
 [compat]
-Serialization = "1.0"
 julia = "1.0"
